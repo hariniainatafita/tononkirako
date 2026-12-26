@@ -1,0 +1,16 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# IMPORTANT: keep admin hash and repo overrides out of git
+gradle.properties
+*.jks
+*.keystore
+keystore.properties

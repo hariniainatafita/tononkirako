@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TononKira TEV</string>
+    <string name="app_short_name">TK.TEV</string>
+    <string name="app_full_title">Tonokira Tanora Elatry ny Voromahery</string>
+    <string name="header_title">TONONKIRA</string>
+    <string name="header_subtitle">Hira sy instrumentale Malagasy</string>
+    <string name="search_hint">Hitady hira...</string>
+    <string name="songs_count">%1$d hira</string>
+    <string name="filter_all">Rehetra</string>
+    <string name="filter_favorites">Ankafizina</string>
+    <string name="filter_new">Vaovao</string>
+    <string name="filter_instrumental">Instrumentale</string>
+    <string name="badge_lyrics_inst">Tononkira + Instrumentale</string>
+    <string name="lyrics_header">TONONKIRA</string>
+    <string name="lyrics_empty">Tsy misy tononkira ho an'ity hira ity.</string>
+    <string name="empty_search">Tsy nahitana hira mifanaraka.</string>
+    <string name="seeding_title">Manomana ny hira...</string>
+    <string name="seeding_subtitle">TK.TEV · Tonokira Tanora Elatry ny Voromahery</string>
+    <string name="sync_up_to_date">Efa nohavaozina</string>
+    <string name="sync_downloaded">%1$d hira vaovao</string>
+    <string name="sync_no_internet">Tsy misy internet</string>
+    <string name="settings_title">Fikirana</string>
+    <string name="settings_wifi_only">Wi-Fi ihany ny fanavaozana</string>
+    <string name="settings_wifi_desc">Aza misintona hira vaovao raha mampiasa data finday</string>
+    <string name="settings_clear_cache">Hamafa ny tahiry tsy ilaina</string>
+    <string name="settings_cache_cleared">Voafafa ny tahiry vonjimaika</string>
+    <string name="settings_about">Mombamomba ny TK.TEV</string>
+    <string name="admin_wrong_password">Diso ny tenimiafina</string>
+    <string name="cd_emblem">TK.TEV TononKira TEV emblem</string>
+    <string name="cd_back">Hiverina</string>
+    <string name="cd_play">Alefaso</string>
+    <string name="cd_pause">Ajanony</string>
+    <string name="cd_next">Manaraka</string>
+    <string name="cd_prev">Teo aloha</string>
+    <string name="cd_favorite">Ankafizina</string>
+    <string name="cd_sync">Havaozy ny hira</string>
+    <string name="cd_settings">Fikirana</string>
+</resources>

@@ -1,0 +1,13 @@
+org.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8
+android.useAndroidX=true
+kotlin.code.style=official
+android.nonTransitiveRClass=true
+
+# Admin SHA-256 password hash (generate with: printf "yourPassword" | sha256sum)
+ADMIN_PASSWORD_HASH=REPLACE_WITH_SHA256_HEX_OF_ADMIN_PASSWORD
+
+# Content CDN base URL (no trailing slash required)
+CONTENT_BASE_URL=https://cdn.jsdelivr.net/gh/hariniainatafita/tonokira-content@main
+
+# GitHub repository in owner/repo format for Admin Contents API uploads
+GITHUB_REPO=hariniainatafita/tonokira-content
